@@ -1,4 +1,4 @@
-# ＜Railsチュートリアルの各章が始められる状態を集めたリポジトリ＞  
+# Railsチュートリアルの各章から始められる状態を集めたリポジトリ 
 
 https://github.com/yasslab/sample_apps
 
