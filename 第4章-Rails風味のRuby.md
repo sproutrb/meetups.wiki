@@ -18,4 +18,12 @@ end
 app/views/layouts/application.html.erb　の編集  
  http://railstutorial.jp/chapters/rails-flavored-ruby?version=4.0#top  
  のリスト4.3  
-</pre>
+
+app/views/static_pages/home.html.erb　の編集  
+ http://railstutorial.jp/chapters/rails-flavored-ruby?version=4.0#top  
+ のリスト4.5
+
+$ rails s　←実行  
+nitrous.ioの「Preview」→「Port3000」  
+URLの最後に　/static_pages/home　を追加しEnter  
+$ ctrl + C ←実行の終了  
