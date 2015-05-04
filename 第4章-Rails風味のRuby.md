@@ -27,3 +27,7 @@ $ rails s　←実行
 nitrous.ioの「Preview」→「Port3000」  
 URLの最後に　/static_pages/home　を追加しEnter  
 $ ctrl + C ←実行の終了  
+
+### 4.6 演習
+
+今回はパス
